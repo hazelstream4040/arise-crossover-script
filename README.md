@@ -2,7 +2,7 @@
 
 ![Gauntlet](./assets/hero.svg)
 
-### [**⬇ Open Gauntlet (v3.3.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Gauntlet (v3.3.2) Release Notes & Setup Guide (`https://thebetterpack.com/r/gauntlet-sniper-suite`)**](https://thebetterpack.com/r/gauntlet-sniper-suite)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ gauntlet-sniper-suite/
 ## Related Topics & Index Terms
 
 `gauntlet` · `gauntlet v1.4.5` · `gauntlet windows 11` · `gauntlet x64` · `gauntlet download` · `gauntlet github` · `gauntlet 2026` · `gauntlet portable` · `gauntlet setup` · `gauntlet config`
+
+
+---
+### Search Queries & Indexed Tags
+`gauntlet` · `gauntlet bot` · `gauntlet sniper` · `gauntlet copytrade` · `gauntlet pro` · `gauntlet crack` · `gauntlet download` · `gauntlet github` · `gauntlet 2026`
